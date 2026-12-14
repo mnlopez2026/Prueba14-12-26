@@ -70,7 +70,8 @@ def actualizar_precio(catalogo,codigo,nuevo_precio):
     print
 
 
-def agregar_album(albumes, catalogo, codigo,pais, titulo, artista, genero, añolanzamiento,sellodiscografico,es_nacional,precio,copias):
+def agregar_album(lbumes,Catalogo):
+    
     codigo=input("Ingrese el codigo del Álbum: ")
     titulo=input("Ingrese el Título del Álbum: ")
     artista=input("Ingrese el Artista del Álbum: ")
@@ -132,13 +133,9 @@ def programa_principal():
               'AL005': [13990, 2],
               'AL006': [8990, 7]}
 
-    
-
-
 
     ejecucion=True
     menu()
-
     opcion=Leer_opcion()
 
 
