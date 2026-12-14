@@ -112,6 +112,7 @@ def agregar_album(albumes, catalogo, codigo,pais, titulo, artista, genero, añol
     print(f"¡El album {titulo} Ha sido Agregado Correctamente!")
 
 def eliminar_albumes(albumes,catalogo,codigo):
+    Cod_album_eliminar=validar_texto(codigo)
 
 
 
@@ -149,10 +150,13 @@ def programa_principal():
                     try:
                         p_min=int(input("Ingrese el precio Minimo del album: "))
                         p_max=int(input("Ingrese el Precio Maximo del album:"))
-                        if print:
-                            print
+                        if p_min <= p_max:
+                            busqueda_precio(Albumes,Catalogo,p_min,p_max)
+                        else:
+                            print("¡Error!, Debe Volver a Intentarlo.")
+                            
                     except ValueError:
-                        print
+                        print("¡Error!, Debe ingresar un Valor numerico Valido")
                 
             elif opcion ==3:
                 buscar_codigo(Albumes,Catalogo)
