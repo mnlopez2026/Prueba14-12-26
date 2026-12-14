@@ -50,7 +50,6 @@ def validar_pais(pais):
     else:
         return False
 
-
 def copias_generos(albumes, catalogo,genero):
     nombregen=input("Ingrese el Nombre de un genero musical: ").strip().lower()
     for i,genero in albumes:
@@ -64,20 +63,11 @@ def buscar_codigo(diccionario, codigo):
         if codigo== catalogo([0]):
             print("codigo encontrado")
         
-
-
 def busqueda_precio(albumes, catalogo,p_min,p_max):
     print
 
-
 def actualizar_precio(catalogo,codigo,nuevo_precio):
     print
-
-
-
-
-
-
 
 
 def agregar_album(albumes, catalogo, codigo,pais, titulo, artista, genero, añolanzamiento,sellodiscografico,es_nacional,precio,copias):
@@ -120,6 +110,8 @@ def agregar_album(albumes, catalogo, codigo,pais, titulo, artista, genero, añol
 
 
     print(f"¡El album {titulo} Ha sido Agregado Correctamente!")
+
+def eliminar_albumes(albumes,catalogo,codigo):
 
 
 
@@ -168,7 +160,7 @@ def programa_principal():
                 agregar_album(Albumes,Catalogo)
                 
             elif opcion ==5:
-                print
+                eliminar_albumes(Albumes,Catalogo)
                 
             elif opcion ==6:
                 print("Programa Finalizado...")
