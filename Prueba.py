@@ -70,8 +70,8 @@ def actualizar_precio(catalogo,codigo,nuevo_precio):
     print
 
 
-def agregar_album(lbumes,Catalogo):
-    
+def agregar_album(albumes,Catalogo):
+
     codigo=input("Ingrese el codigo del Álbum: ")
     titulo=input("Ingrese el Título del Álbum: ")
     artista=input("Ingrese el Artista del Álbum: ")
